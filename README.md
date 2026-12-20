@@ -1,7 +1,13 @@
 # 7bee
 
-This is the official download repository for [7bee](https://7bee.app), a desktop toolbox for running Snaps locally.
+[7bee](https://7bee.app) is a desktop toolbox for running Snaps locally.
 
-[Browse releases](https://github.com/7bee-studio/7bee/releases) for installers, update files and release notes. If no releases are listed, there is no public installer available here yet.
+## Windows
 
-Use the installer listed for your operating system under **Assets**. GitHub's automatic source archives contain repository documentation only.
+7bee for Windows will be distributed through Microsoft Store. The Store handles installation and updates. Visit [7bee.app](https://7bee.app/#download) for availability.
+
+## macOS
+
+[Browse releases](https://github.com/7bee-studio/7bee/releases) for macOS installers and release notes. If the list is empty, no public macOS installer is available yet.
+
+The automatic source archives contain repository documentation only.
