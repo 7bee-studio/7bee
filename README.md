@@ -4,7 +4,7 @@
 
 ## Windows
 
-7bee for Windows will be distributed through Microsoft Store. The Store handles installation and updates. Visit [7bee.app](https://7bee.app/#download) for availability.
+The standalone Windows installer is not yet available. When released, it will be listed here with its SHA-256 checksum and on [7bee.app](https://7bee.app/#download). It will not require a Microsoft Store account.
 
 ## macOS
 
